@@ -9,7 +9,7 @@ const ALLOWED_SHORT_NAMES = ['a', 'b', 'i', 'j', '_']
 
 /** Syntax that makes a reader stop and look it up. */
 const CLEVER_SYNTAX = [
-  { selector: "AssignmentExpression[operator=/^(\\?\\?|\\|\\||&&)=$/]", message: 'Write the check out: `if (x == null) x = ...`, not `??=`, `||=` or `&&=`.' },
+  { selector: 'AssignmentExpression[operator=/^(\\?\\?|\\|\\||&&)=$/]', message: 'Write the check out: `if (x == null) x = ...`, not `??=`, `||=` or `&&=`.' },
   { selector: 'ObjectExpression > Property[computed=true]', message: 'Use plain keys. To set a dynamic key, assign it on its own line: `counts[key] = 0`.' },
   { selector: 'SequenceExpression', message: 'One expression per statement: no comma operator.' },
 ]
